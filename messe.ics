@@ -318,4 +318,22 @@ UID:1795946400-1@st-irenee
 LOCATION:560 Atwater Ave\, Montréal\, QC H4C 1M9
 DESCRIPTION:Messe en forme extraordinaire du rite romain (messe chantée).
 END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Messe chantée (mardi) - Saint-Irénée
+DTSTART:20261201T190000-0400
+DTEND:20261201T203000-0400
+DTSTAMP:20261206T051742Z
+UID:1796151600-0@st-irenee
+LOCATION:560 Atwater Ave\, Montréal\, QC H4C 1M9
+DESCRIPTION:Messe en forme extraordinaire du rite romain (messe chantée).
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Messe chantée (dimanche) - Saint-Irénée
+DTSTART:20261206T100000-0400
+DTEND:20261206T113000-0400
+DTSTAMP:20261206T051742Z
+UID:1796551200-1@st-irenee
+LOCATION:560 Atwater Ave\, Montréal\, QC H4C 1M9
+DESCRIPTION:Messe en forme extraordinaire du rite romain (messe chantée).
+END:VEVENT
 END:VCALENDAR
